@@ -1,0 +1,2 @@
+In Java 11 contains a brand new Garbage Collector, ZGC, which promises very low pause times on multi-terabyte heaps.
+ZGC’s multi-terabyte heaps with low (<10ms) pause times and impact on overall application performance (<15% on throughput).
